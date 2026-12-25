@@ -2,12 +2,12 @@
   "dependencies": {
     "changelogplease": "1.1.0",
     "colors": "0.6.2",
-    "semver": "2.2.1",
-    "shelljs": "0.2.6",
+    "semver": "5.7.3",
+    "shelljs": "0.8.5",
     "which": "1.0.5"
   },
   "devDependencies": {
-    "grunt": "0.4.1",
+    "grunt": "1.5.3",
     "grunt-contrib-jshint": "~0.7.2"
   },
   "scripts": {
